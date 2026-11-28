@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-text-size="normal">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jaewon Byun (변재원) — Academic Portfolio</title>
+  <meta name="description" content="Academic portfolio of Jaewon Byun (he/him), PhD Student in Sociocultural Anthropology at the University of Minnesota.">
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS (WCAG AAA Light & High-Contrast Dark Modes)
+       ========================================================================== */
+    :root {
+      --bg-page: #FFFFFF;
+      --bg-surface: #F7F7F7;
+      --bg-toolbar: #F2F2F2;
+      --text-primary: #111111;
+      --text-secondary: #444444;
+      --link-color: #004494;
+      --link-hover-bg: #E6F0FA;
+      --border-subtle: #CCCCCC;
+      --border-strong: #111111;
+      --focus-ring: #004494;
+      --btn-primary-bg: #111111;
+      --btn-primary-text: #FFFFFF;
+      --btn-secondary-bg: #FFFFFF;
+      --btn-secondary-text: #111111;
+      --active-bg: #111111;
+      --active-text: #FFFFFF;
+      --base-font-size: 19px;
+    }
+
+    html[data-theme="dark"] {
+      --bg-page: #000000;
+      --bg-surface: #121212;
+      --bg-toolbar: #161616;
+      --text-primary: #FFFFFF;
+      --text-secondary: #DCDCDC;
+      --link-color: #8CC8FF;
+      --link-hover-bg: #132A40;
+      --border-subtle: #555555;
+      --border-strong: #FFFFFF;
+      --focus-ring: #8CC8FF;
+      --btn-primary-bg: #FFFFFF;
+      --btn-primary-text: #000000;
+      --btn-secondary-bg: #000000;
+      --btn-secondary-text: #FFFFFF;
+      --active-bg: #FFFFFF;
+      --active-text: #000000;
+    }
+
+    html[data-text-size="normal"] {
+      --base-font-size: 19px;
+    }
+    html[data-text-size="large"] {
+      --base-font-size: 22px;
+    }
+    html[data-text-size="xlarge"] {
+      --base-font-size: 26px;
+    }
+
+    /* ==========================================================================
+       2. RESET & BASE TYPOGRAPHY (Strictly Arial + Korean Sans-Serif Fallback)
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      font-family: Arial, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    }
+
+    html {
+      font-size: var(--base-font-size);
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Clear 3px solid focus outlines for keyboard navigation */
+    *:focus-visible {
+      outline: 3px solid var(--focus-ring);
+      outline-offset: 3px;
+    }
+
+    a {
+      color: var(--link-color);
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+      text-decoration-thickness: 1.5px;
+      border-radius: 3px;
+    }
+
+    a:hover {
+      background-color: var(--link-hover-bg);
+    }
+
+    p {
+      margin: 0 0 1.15rem 0;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      line-height: 1.35;
+      color: var(--text-primary);
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      padding-bottom: 0.75rem;
+      margin-bottom: 1.75rem;
+      border-bottom: 1.5px solid var(--border-subtle);
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+    }
+
+    h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* ==========================================================================
+       3. LAYOUT CONTAINERS
+       ========================================================================== */
+    .container {
+      width: 100%;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    .reading-measure {
+      max-width: 72ch;
+    }
+
+    /* ==========================================================================
+       4. STICKY TOP ACCESSIBILITY TOOLBAR
+       ========================================================================== */
+    .a11y-toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: var(--bg-toolbar);
+      border-bottom: 1.5px solid var(--border-subtle);
+      padding: 0.6rem 0;
+    }
+
+    .toolbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .toolbar-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .skip-link {
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 0.35rem 0.6rem;
+      border: 1.5px solid transparent;
+      border-radius: 6px;
+    }
+
+    .size-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .toolbar-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      margin-right: 0.2rem;
+    }
+
+    .tool-btn {
+      background-color: var(--btn-secondary-bg);
+      color: var(--btn-secondary-text);
+      border: 1.5px solid var(--border-strong);
+      border-radius: 6px;
+      padding: 0.3rem 0.65rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      min-height: 38px;
+      min-width: 38px;
+    }
+
+    .tool-btn[aria-pressed="true"] {
+      background-color: var(--active-bg);
+      color: var(--active-text);
+    }
+
+    /* ==========================================================================
+       5. SITE HEADER & ARIA TAB NAVIGATION
+       ========================================================================== */
+    .site-header {
+      border-bottom: 2px solid var(--border-strong);
+      padding: 2.25rem 0 1.75rem 0;
+    }
+
+    .site-identity {
+      margin-bottom: 1.5rem;
+    }
+
+    .name-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.6rem;
+    }
+
+    .site-title {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+
+    .site-title:hover {
+      background-color: transparent;
+      text-decoration: underline;
+    }
+
+    .korean-name {
+      font-weight: 400;
+    }
+
+    .pronouns {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .site-subtitle {
+      margin-top: 0.45rem;
+      font-size: 0.98rem;
+      color: var(--text-secondary);
+    }
+
+    .tablist {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .tab-btn {
+      background-color: transparent;
+      color: var(--text-primary);
+      border: 2px solid transparent;
+      border-radius: 6px;
+      padding: 0.5rem 0.9rem;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--border-strong);
+      background-color: var(--bg-surface);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background-color: var(--active-bg);
+      color: var(--active-text);
+      border-color: var(--border-strong);
+    }
+
+    /* ==========================================================================
+       6. MAIN CONTENT, CARDS & CV DETAILS
+       ========================================================================== */
+    main {
+      padding: 2.5rem 0 3.5rem 0;
+      min-height: 60vh;
+    }
+
+    .tabpanel {
+      display: none;
+    }
+
+    .tabpanel.active {
+      display: block;
+    }
+
+    .card {
+      background-color: var(--bg-surface);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .section-block {
+      margin-bottom: 2.5rem;
+    }
+
+    .section-heading-line {
+      padding-bottom: 0.45rem;
+      margin-bottom: 1.25rem;
+      border-bottom: 1.5px solid var(--border-subtle);
+    }
+
+    .keyword-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.75rem 0;
+    }
+
+    .keyword-tag {
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      border: 1.5px solid var(--border-strong);
+      border-radius: 6px;
+      padding: 0.25rem 0.75rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.18rem 0.6rem;
+      border: 1.5px solid var(--border-strong);
+      border-radius: 6px;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .meta-text {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.9rem;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-top: 1rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.5rem 0.95rem;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border-radius: 6px;
+      border: 2px solid var(--border-strong);
+      cursor: pointer;
+      text-decoration: none;
+      min-height: 42px;
+    }
+
+    .btn-primary {
+      background-color: var(--btn-primary-bg);
+      color: var(--btn-primary-text);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.88;
+      background-color: var(--btn-primary-bg);
+    }
+
+    .btn-secondary {
+      background-color: var(--btn-secondary-bg);
+      color: var(--btn-secondary-text);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-toolbar);
+    }
+
+    .abstract-box {
+      margin-top: 1.15rem;
+      padding-top: 1rem;
+      border-top: 1.5px solid var(--border-subtle);
+      font-size: 0.95rem;
+    }
+
+    .clean-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .clean-list li {
+      margin-bottom: 0.85rem;
+    }
+
+    .clean-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .bullet-list {
+      padding-left: 1.35rem;
+      margin: 0;
+    }
+
+    .bullet-list li {
+      margin-bottom: 0.75rem;
+    }
+
+    .bullet-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .publications {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .publications > li {
+      margin-bottom: 1.15rem;
+    }
+
+    .publications > li:last-child {
+      margin-bottom: 0;
+    }
+
+    .publications ul {
+      padding-left: 1.35rem;
+      margin: 0.4rem 0 0 0;
+    }
+
+    .publications ul li {
+      margin-bottom: 0.65rem;
+    }
+
+    .publications ul li:last-child {
+      margin-bottom: 0;
+    }
+
+    .cv-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      margin-bottom: 1.75rem;
+      border-bottom: 1.5px solid var(--border-subtle);
+    }
+
+    .cv-header-row h1 {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    details.cv-details {
+      background-color: var(--bg-surface);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin-top: 1.15rem;
+      margin-bottom: 1.15rem;
+    }
+
+    details.cv-details summary {
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      color: var(--text-primary);
+      padding: 0.2rem 0;
+      border-radius: 4px;
+    }
+
+    details.cv-details summary:focus-visible {
+      outline: 3px solid var(--focus-ring);
+      outline-offset: 3px;
+    }
+
+    details.cv-details[open] summary {
+      margin-bottom: 1rem;
+      padding-bottom: 0.6rem;
+      border-bottom: 1.5px solid var(--border-subtle);
+    }
+
+    .cv-sublist {
+      padding-left: 1.35rem;
+      margin: 0.35rem 0 0 0;
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+    }
+
+    .cv-sublist li {
+      margin-bottom: 0.3rem;
+    }
+
+    /* ==========================================================================
+       7. FOOTER
+       ========================================================================== */
+    .site-footer {
+      border-top: 2px solid var(--border-strong);
+      padding: 1.75rem 0 2.5rem 0;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    @media (max-width: 600px) {
+      .site-title {
+        font-size: 1.6rem;
+      }
+      .card {
+        padding: 1.15rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky Top Accessibility Toolbar -->
+  <div class="a11y-toolbar" role="region" aria-label="Accessibility Controls">
+    <div class="container toolbar-inner">
+      <a href="#main-content" class="skip-link">Skip to main content</a>
+
+      <div class="toolbar-controls">
+        <div class="size-group" role="group" aria-label="Font size controls">
+          <span class="toolbar-label">Text Size:</span>
+          <button type="button" class="tool-btn" data-size="normal" aria-pressed="true" aria-label="Default text size (19px)">A</button>
+          <button type="button" class="tool-btn" data-size="large" aria-pressed="false" aria-label="Large text size (22px)">A+</button>
+          <button type="button" class="tool-btn" data-size="xlarge" aria-pressed="false" aria-label="Extra large text size (26px)">A++</button>
+        </div>
+
+        <button type="button" id="theme-toggle" class="tool-btn" aria-pressed="false">
+          High-Contrast Dark
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Site Header & 4-Tab Navigation -->
+  <header class="site-header">
+    <div class="container">
+      <div class="site-identity">
+        <div class="name-row">
+          <a href="#home" id="home-title-link" class="site-title">
+            Jaewon Byun <span lang="ko" class="korean-name">(변재원)</span>
+          </a>
+          <span class="pronouns">(he/him)</span>
+        </div>
+        <p class="site-subtitle">
+          PhD Student, Department of Anthropology (Sociocultural Anthropology), University of Minnesota
+        </p>
+      </div>
+
+      <nav aria-label="Primary Portfolio Navigation">
+        <div class="tablist" role="tablist" aria-label="Portfolio Sections">
+          <button type="button" role="tab" id="tab-home" class="tab-btn" data-target="home" aria-controls="panel-home" aria-selected="true" tabindex="0">
+            Home / About
+          </button>
+          <button type="button" role="tab" id="tab-research" class="tab-btn" data-target="research" aria-controls="panel-research" aria-selected="false" tabindex="-1">
+            Research
+          </button>
+          <button type="button" role="tab" id="tab-writing" class="tab-btn" data-target="writing" aria-controls="panel-writing" aria-selected="false" tabindex="-1">
+            Writing &amp; Manuscripts
+          </button>
+          <button type="button" role="tab" id="tab-cv" class="tab-btn" data-target="cv" aria-controls="panel-cv" aria-selected="false" tabindex="-1">
+            CV
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Screen Reader Status Announcer -->
+  <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Main Content Area -->
+  <main id="main-content" class="container">
+
+    <!-- ======================================================================
+         TAB 1: HOME / ABOUT
+         ====================================================================== -->
+    <section id="panel-home" class="tabpanel active" role="tabpanel" aria-labelledby="tab-home">
+      <h1 tabindex="-1">About</h1>
+
+      <ul class="keyword-list" aria-label="Research Keywords">
+        <li class="keyword-tag">Critical Disability Studies</li>
+        <li class="keyword-tag">Critical Ethnic Studies</li>
+        <li class="keyword-tag">Political Anthropology</li>
+      </ul>
+
+      <div class="reading-measure section-block">
+        <p>
+          <strong>Jaewon Byun</strong> (he/him) is a PhD student in Sociocultural Anthropology at the University of Minnesota. Before coming to Minnesota, he studied Theatre Studies at Korea National University of Arts, Public Administration at Seoul National University, and Cultural Sociology at KU Leuven. His doctoral research examines the intersections of care and security in Minnesota through the lens of Disability Anthropology.
+        </p>
+        <p>
+          Before starting his scholarly trajectory, he interned as the first disabled Googler at Google Korea, served as public policy director at Solidarity Against Disability Discrimination (<span lang="ko">전국장애인차별철폐연대</span>), wrote a monthly opinion column for the Kyunghyang Shinmun (<span lang="ko">경향신문</span>), and was selected as a Kakao Impact Fellow. Throughout his career, he has consulted with human rights organizations, corporations, law firms, and government entities, including the National Assembly and the U.S. Embassy in South Korea.
+        </p>
+      </div>
+
+      <div class="card reading-measure">
+        <h2>Contact</h2>
+        <ul class="clean-list">
+          <li>
+            <strong>Email:</strong>
+            <a href="mailto:byun0045@umn.edu">byun0045@umn.edu</a>
+          </li>
+          <li>
+            <strong>Affiliation:</strong>
+            Department of Anthropology, University of Minnesota
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         TAB 2: RESEARCH
+         ====================================================================== -->
+    <section id="panel-research" class="tabpanel" role="tabpanel" aria-labelledby="tab-research">
+      <h1 tabindex="-1">Research</h1>
+
+      <div class="reading-measure">
+        <article class="card">
+          <span class="badge">Current Doctoral Research</span>
+          <h2>Care and Security</h2>
+          <p>
+            Ethnographic inquiry examining how state security and grassroots care practices collide and are redefined by disabled BIPOC communities, with a focus on Operation Metro Surge in Minnesota.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         TAB 3: WRITING & MANUSCRIPTS
+         ====================================================================== -->
+    <section id="panel-writing" class="tabpanel" role="tabpanel" aria-labelledby="tab-writing">
+      <h1 tabindex="-1">Writing &amp; Manuscripts</h1>
+
+      <div class="reading-measure">
+        <!-- Conference Presentations (2026) -->
+        <div class="section-block">
+          <h2 class="section-heading-line">Conference Presentations (2026)</h2>
+
+          <!-- Annual Disability & Accessibility Symposium at Yale 2026 -->
+          <article class="card">
+            <span class="badge">Yale 2026 &middot; New Haven</span>
+            <h3>Crip Fetishism: An Autoethnography of Living Labor in Critical Disability Studies in the US</h3>
+            <p class="meta-text">Annual Disability &amp; Accessibility Symposium, New Haven, 2026</p>
+
+            <div class="btn-row">
+              <button type="button" class="btn btn-secondary toggle-btn" aria-expanded="false" aria-controls="abstract-yale" data-open-label="Read Abstract" data-close-label="Hide Abstract">
+                Read Abstract
+              </button>
+              <a href="mailto:byun0045@umn.edu?subject=Paper%20Request:%20Crip%20Fetishism" class="btn btn-primary">
+                Request Paper via Email
+              </a>
+            </div>
+
+            <div id="abstract-yale" class="abstract-box hidden">
+              <p>
+                <strong>Abstract:</strong> Drawing on seven months of autoethnographic experience as a disabled doctoral student in the U.S., this paper examines how critical disability studies operates within ableist academic structures and capitalist labor relations. Adapting Marx&rsquo;s commodity fetishism alongside crip theory and disability genealogies, it theorizes &ldquo;crip fetishism&rdquo; to show how emancipatory theories can alienate disabled laborers and reclaim everyday solidarity.
+              </p>
+            </div>
+          </article>
+
+          <!-- American Studies Association 2026 -->
+          <article class="card">
+            <span class="badge">ASA 2026 &middot; Chicago</span>
+            <h3>The Arena of Cura: An Ethnography of Crip Care in Operation Metro Surge</h3>
+            <p class="meta-text">American Studies Association (ASA) Annual Meeting, Chicago, 2026</p>
+
+            <div class="btn-row">
+              <button type="button" class="btn btn-secondary toggle-btn" aria-expanded="false" aria-controls="abstract-asa" data-open-label="Read Abstract" data-close-label="Hide Abstract">
+                Read Abstract
+              </button>
+              <a href="mailto:byun0045@umn.edu?subject=Paper%20Request:%20The%20Arena%20of%20Cura" class="btn btn-primary">
+                Request Paper via Email
+              </a>
+            </div>
+
+            <div id="abstract-asa" class="abstract-box hidden">
+              <p>
+                <strong>Abstract:</strong> Draws on an ethnographic encounter between an elderly Indigenous disabled woman and an East Asian disabled F-1 visa holder in South Minneapolis during Operation Metro Surge. Engaging John T. Hamilton's philology of Cura, Heidegger, and Jina B. Kim's infrastructure of care, the paper introduces &ldquo;the Arena of Cura&rdquo; to analyze the antagonism between state security and disability care, proposing &ldquo;fugitive security&rdquo; as a ground-up practice of collective survival.
+              </p>
+            </div>
+          </article>
+
+          <!-- American Anthropological Association 2026 -->
+          <article class="card">
+            <span class="badge">AAA 2026 &middot; St. Louis</span>
+            <h3>Tethered Tethering: Correspondence, Lines, and the Crip Abject</h3>
+            <p class="meta-text">American Anthropological Association (AAA) Annual Meeting, St. Louis, 2026</p>
+
+            <div class="btn-row">
+              <button type="button" class="btn btn-secondary toggle-btn" aria-expanded="false" aria-controls="abstract-aaa" data-open-label="Read Abstract" data-close-label="Hide Abstract">
+                Read Abstract
+              </button>
+              <a href="mailto:byun0045@umn.edu?subject=Paper%20Request:%20Tethered%20Tethering" class="btn btn-primary">
+                Request Paper via Email
+              </a>
+            </div>
+
+            <div id="abstract-aaa" class="abstract-box hidden">
+              <p>
+                <strong>Abstract:</strong> Critically engages Tim Ingold's concepts of correspondence and the line through queer crip autotheory and an ethnography of queer hookup culture. Examining how ableist sensory regimes relegate disabled bodies to the abject, the paper introduces &ldquo;tethered tethering&rdquo; to capture the existential tension between the ontological condition of disability and the embodied intentionality to connect.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Books & Journal Articles (Korean) -->
+        <div class="section-block">
+          <h2 class="section-heading-line">Books &amp; Journal Articles (Korean)</h2>
+
+          <article class="card">
+            <ul class="publications">
+              <li>
+                <strong>Solo-authored book</strong>
+                <ul>
+                  <li>
+                    <span lang="ko">장애시민 불복종 (창비, 2023)</span> &mdash; Disabled Civil Disobedience<br>
+                    <small style="color: var(--text-secondary);">&#9733; Nominated for the 2024 Korea Publication Culture Award</small>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <strong>Co-authored books</strong>
+                <ul>
+                  <li>
+                    <span lang="ko">우리의 상처가 미래를 바꿀 수 있을까 (동아시아, 2023)</span> &mdash; Disability and COVID-19
+                  </li>
+                  <li>
+                    <span lang="ko">장애, 시설을 나서다 (진실의힘, 2025)</span> &mdash; Disability and Deinstitutionalization Policy<br>
+                    <small style="color: var(--text-secondary);">&#9733; Selected for the 2025 Sejong Books</small>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <strong>Journal Article</strong>
+                <ul>
+                  <li>
+                    &ldquo;<span lang="ko">치유를 바라는 마음</span>&rdquo; (<span lang="ko">한국고전여성문학연구</span>, 2024) &mdash; <em>Desire of Cure</em>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         TAB 4: CV
+         ====================================================================== -->
+    <section id="panel-cv" class="tabpanel" role="tabpanel" aria-labelledby="tab-cv">
+      <div class="cv-header-row">
+        <h1 tabindex="-1">Curriculum Vitae</h1>
+        <a href="https://docs.google.com/document/d/1RjOxyO-jmT27RkmCKaQ4QMhM1cgaWdMjUQICGgCRNxg/preview" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          View Full CV
+        </a>
+      </div>
+
+      <div class="reading-measure">
+        <!-- 1. Education -->
+        <div class="section-block">
+          <h2 class="section-heading-line">Education</h2>
+          <ul class="clean-list">
+            <li>
+              <strong>University of Minnesota, College of Liberal Arts</strong> | 2025&ndash;Present<br>
+              Doctoral Student in Sociocultural Anthropology
+            </li>
+            <li>
+              <strong>KU Leuven, Faculty of Social Science</strong> | 2024&ndash;2025<br>
+              M.A. in Cultural Sociology
+            </li>
+            <li>
+              <strong>Seoul National University, Graduate School of Public Administration</strong> | 2022&ndash;2024<br>
+              Doctoral Student in Public Administration
+            </li>
+            <li>
+              <strong>Seoul National University, Graduate School of Public Administration</strong> | 2020<br>
+              M.P.A. in Public Administration
+            </li>
+            <li>
+              <strong>Korea National University of Arts, School of Drama</strong> | 2017<br>
+              B.A. in Theatre Studies
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Jaewon Byun (<span lang="ko">변재원</span>) &middot; Built for web accessibility.</span>
+      <a href="mailto:byun0045@umn.edu">byun0045@umn.edu</a>
+    </div>
+  </footer>
+
+  <!-- Pure Vanilla JavaScript (Zero External Dependencies) -->
+  <script>
+    (function () {
+      'use strict';
+
+      const htmlEl = document.documentElement;
+      const announcer = document.getElementById('sr-announcer');
+      const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+      const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+      const homeTitleLink = document.getElementById('home-title-link');
+      const sizeButtons = Array.from(document.querySelectorAll('[data-size]'));
+      const themeToggle = document.getElementById('theme-toggle');
+
+      function announce(text) {
+        announcer.textContent = '';
+        window.setTimeout(function () {
+          announcer.textContent = text;
+        }, 40);
+      }
+
+      /* 1. Font Size Controls */
+      sizeButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const size = btn.getAttribute('data-size');
+          htmlEl.setAttribute('data-text-size', size);
+          sizeButtons.forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          announce('Text size set to ' + btn.getAttribute('aria-label'));
+        });
+      });
+
+      /* 2. High-Contrast Dark Mode Toggle */
+      themeToggle.addEventListener('click', function () {
+        const isDark = htmlEl.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          htmlEl.setAttribute('data-theme', 'light');
+          themeToggle.setAttribute('aria-pressed', 'false');
+          themeToggle.textContent = 'High-Contrast Dark';
+          announce('Switched to WCAG AAA Light Mode');
+        } else {
+          htmlEl.setAttribute('data-theme', 'dark');
+          themeToggle.setAttribute('aria-pressed', 'true');
+          themeToggle.textContent = 'Light Mode';
+          announce('Switched to WCAG AAA High-Contrast Dark Mode');
+        }
+      });
+
+      /* 3. ARIA Tab Switching (Click + Left/Right/Home/End Keys) */
+      function activateTab(targetId, focusHeading) {
+        tabs.forEach(function (tab) {
+          const isSelected = tab.getAttribute('data-target') === targetId;
+          tab.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+          tab.setAttribute('tabindex', isSelected ? '0' : '-1');
+        });
+
+        panels.forEach(function (panel) {
+          const isMatch = panel.id === 'panel-' + targetId;
+          panel.classList.toggle('active', isMatch);
+          if (isMatch && focusHeading) {
+            const heading = panel.querySelector('h1');
+            if (heading) {
+              heading.focus({ preventScroll: true });
+              announce('Opened ' + heading.textContent.trim() + ' section');
+            }
+          }
+        });
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      tabs.forEach(function (tab, index) {
+        tab.addEventListener('click', function () {
+          activateTab(tab.getAttribute('data-target'), true);
+        });
+
+        tab.addEventListener('keydown', function (e) {
+          let nextIndex = null;
+          if (e.key === 'ArrowRight') {
+            nextIndex = (index + 1) % tabs.length;
+          } else if (e.key === 'ArrowLeft') {
+            nextIndex = (index - 1 + tabs.length) % tabs.length;
+          } else if (e.key === 'Home') {
+            nextIndex = 0;
+          } else if (e.key === 'End') {
+            nextIndex = tabs.length - 1;
+          }
+
+          if (nextIndex !== null) {
+            e.preventDefault();
+            const nextTab = tabs[nextIndex];
+            activateTab(nextTab.getAttribute('data-target'), false);
+            nextTab.focus();
+          }
+        });
+      });
+
+      homeTitleLink.addEventListener('click', function (e) {
+        e.preventDefault();
+        activateTab('home', true);
+      });
+
+      /* 4. Expandable Abstracts Toggle */
+      document.querySelectorAll('.toggle-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const target = document.getElementById(btn.getAttribute('aria-controls'));
+          if (!target) return;
+          const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', isExpanded ? 'false' : 'true');
+          btn.textContent = isExpanded
+            ? btn.getAttribute('data-open-label')
+            : btn.getAttribute('data-close-label');
+          target.classList.toggle('hidden', isExpanded);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
