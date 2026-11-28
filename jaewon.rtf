@@ -1,0 +1,1009 @@
+{\rtf1\ansi\ansicpg949\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red109\green109\blue109;\red255\green255\blue254;\red251\green0\blue7;
+\red0\green0\blue0;\red42\green42\blue42;\red107\green0\blue1;\red0\green0\blue255;\red15\green112\blue1;
+\red9\green60\blue148;\red19\green118\blue70;\red144\green1\blue18;\red14\green110\blue109;}
+{\*\expandedcolortbl;;\cssrgb\c50196\c50196\c50196;\cssrgb\c100000\c100000\c99608;\cssrgb\c100000\c0\c0;
+\cssrgb\c0\c0\c0;\cssrgb\c21961\c21961\c21961;\cssrgb\c50196\c0\c0;\cssrgb\c0\c0\c100000;\cssrgb\c0\c50196\c0;
+\cssrgb\c1569\c31765\c64706;\cssrgb\c3529\c52549\c34510;\cssrgb\c63922\c8235\c8235;\cssrgb\c0\c50196\c50196;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!DOCTYPE\cf4 \strokec4  html\cf2 \strokec2 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 <\cf7 \strokec7 html\cf0 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf8 \strokec8 "en"\cf0 \strokec5  \cf4 \strokec4 data-theme\cf6 \strokec6 =\cf8 \strokec8 "light"\cf0 \strokec5  \cf4 \strokec4 data-text-size\cf6 \strokec6 =\cf8 \strokec8 "normal"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf7 \strokec7 head\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3   \cf6 \strokec6 <\cf7 \strokec7 meta\cf0 \strokec5  \cf4 \strokec4 charset\cf6 \strokec6 =\cf8 \strokec8 "UTF-8"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 meta\cf0 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "viewport"\cf0 \strokec5  \cf4 \strokec4 content\cf6 \strokec6 =\cf8 \strokec8 "width=device-width, initial-scale=1.0"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 title\cf6 \strokec6 >\cf0 \strokec5 Jaewon Byun (\uc0\u48320 \u51116 \u50896 ) \'97 Academic Portfolio\cf6 \strokec6 </\cf7 \strokec7 title\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 meta\cf0 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "description"\cf0 \strokec5  \cf4 \strokec4 content\cf6 \strokec6 =\cf8 \strokec8 "Academic portfolio of Jaewon Byun (he/him), PhD Student in Sociocultural Anthropology at the University of Minnesota."\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 style\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf9 \strokec9 /* ==========================================================================\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf9 \cb3 \strokec9        1. DESIGN TOKENS (WCAG AAA Light & High-Contrast Dark Modes)\cf0 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9        ========================================================================== */\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf7 \strokec7 :root\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 --bg-page:\cf0 \strokec5  \cf10 \strokec10 #FFFFFF\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --bg-surface:\cf0 \strokec5  \cf10 \strokec10 #F7F7F7\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --bg-toolbar:\cf0 \strokec5  \cf10 \strokec10 #F2F2F2\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --text-primary:\cf0 \strokec5  \cf10 \strokec10 #111111\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --text-secondary:\cf0 \strokec5  \cf10 \strokec10 #444444\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --link-color:\cf0 \strokec5  \cf10 \strokec10 #004494\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --link-hover-bg:\cf0 \strokec5  \cf10 \strokec10 #E6F0FA\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --border-subtle:\cf0 \strokec5  \cf10 \strokec10 #CCCCCC\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --border-strong:\cf0 \strokec5  \cf10 \strokec10 #111111\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --focus-ring:\cf0 \strokec5  \cf10 \strokec10 #004494\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --btn-primary-bg:\cf0 \strokec5  \cf10 \strokec10 #111111\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --btn-primary-text:\cf0 \strokec5  \cf10 \strokec10 #FFFFFF\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --btn-secondary-bg:\cf0 \strokec5  \cf10 \strokec10 #FFFFFF\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --btn-secondary-text:\cf0 \strokec5  \cf10 \strokec10 #111111\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --active-bg:\cf0 \strokec5  \cf10 \strokec10 #111111\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --active-text:\cf0 \strokec5  \cf10 \strokec10 #FFFFFF\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --base-font-size:\cf0 \strokec5  \cf11 \strokec11 19px\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 html\cf0 \strokec5 [\cf10 \strokec10 data-theme\cf0 \strokec5 =\cf12 \strokec12 "dark"\cf0 \strokec5 ] \{\cb1 \
+\cb3       \cf4 \strokec4 --bg-page:\cf0 \strokec5  \cf10 \strokec10 #000000\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --bg-surface:\cf0 \strokec5  \cf10 \strokec10 #121212\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --bg-toolbar:\cf0 \strokec5  \cf10 \strokec10 #161616\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --text-primary:\cf0 \strokec5  \cf10 \strokec10 #FFFFFF\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --text-secondary:\cf0 \strokec5  \cf10 \strokec10 #DCDCDC\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --link-color:\cf0 \strokec5  \cf10 \strokec10 #8CC8FF\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --link-hover-bg:\cf0 \strokec5  \cf10 \strokec10 #132A40\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --border-subtle:\cf0 \strokec5  \cf10 \strokec10 #555555\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --border-strong:\cf0 \strokec5  \cf10 \strokec10 #FFFFFF\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --focus-ring:\cf0 \strokec5  \cf10 \strokec10 #8CC8FF\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --btn-primary-bg:\cf0 \strokec5  \cf10 \strokec10 #FFFFFF\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --btn-primary-text:\cf0 \strokec5  \cf10 \strokec10 #000000\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --btn-secondary-bg:\cf0 \strokec5  \cf10 \strokec10 #000000\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --btn-secondary-text:\cf0 \strokec5  \cf10 \strokec10 #FFFFFF\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --active-bg:\cf0 \strokec5  \cf10 \strokec10 #FFFFFF\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 --active-text:\cf0 \strokec5  \cf10 \strokec10 #000000\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 html\cf0 \strokec5 [\cf10 \strokec10 data-text-size\cf0 \strokec5 =\cf12 \strokec12 "normal"\cf0 \strokec5 ] \{\cb1 \
+\cb3       \cf4 \strokec4 --base-font-size:\cf0 \strokec5  \cf11 \strokec11 19px\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\cb3     \cf7 \strokec7 html\cf0 \strokec5 [\cf10 \strokec10 data-text-size\cf0 \strokec5 =\cf12 \strokec12 "large"\cf0 \strokec5 ] \{\cb1 \
+\cb3       \cf4 \strokec4 --base-font-size:\cf0 \strokec5  \cf11 \strokec11 22px\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\cb3     \cf7 \strokec7 html\cf0 \strokec5 [\cf10 \strokec10 data-text-size\cf0 \strokec5 =\cf12 \strokec12 "xlarge"\cf0 \strokec5 ] \{\cb1 \
+\cb3       \cf4 \strokec4 --base-font-size:\cf0 \strokec5  \cf11 \strokec11 26px\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf9 \strokec9 /* ==========================================================================\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf9 \cb3 \strokec9        2. RESET & BASE TYPOGRAPHY (Strictly Arial + Korean Sans-Serif Fallback)\cf0 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9        ========================================================================== */\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf7 \strokec7 *\cf0 \strokec5 , \cf7 \strokec7 *::before\cf0 \strokec5 , \cf7 \strokec7 *::after\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 box-sizing:\cf0 \strokec5  \cf10 \strokec10 border-box\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-family:\cf0 \strokec5  \cf10 \strokec10 Arial\cf0 \strokec5 , \cf12 \strokec12 "Apple SD Gothic Neo"\cf0 \strokec5 , \cf12 \strokec12 "Malgun Gothic"\cf0 \strokec5 , \cf10 \strokec10 sans-serif\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 html\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf10 \strokec10 var(--base-font-size)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 var(--bg-page)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--text-primary)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 scroll-behavior:\cf0 \strokec5  \cf10 \strokec10 smooth\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 body\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 var(--bg-page)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--text-primary)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 line-height:\cf0 \strokec5  \cf11 \strokec11 1.75\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 -webkit-font-smoothing:\cf0 \strokec5  \cf10 \strokec10 antialiased\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf9 \strokec9 /* Clear 3px solid focus outlines for keyboard navigation */\cf0 \cb1 \strokec5 \
+\cb3     \cf7 \strokec7 *:focus-visible\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 outline:\cf0 \strokec5  \cf11 \strokec11 3px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 var(--focus-ring)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 outline-offset:\cf0 \strokec5  \cf11 \strokec11 3px\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 a\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--link-color)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 text-decoration:\cf0 \strokec5  \cf10 \strokec10 underline\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 text-underline-offset:\cf0 \strokec5  \cf11 \strokec11 0.2em\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 text-decoration-thickness:\cf0 \strokec5  \cf11 \strokec11 1.5px\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-radius:\cf0 \strokec5  \cf11 \strokec11 3px\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 a:hover\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 var(--link-hover-bg)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 p\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 1.15rem\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 p:last-child\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 h1\cf0 \strokec5 , \cf7 \strokec7 h2\cf0 \strokec5 , \cf7 \strokec7 h3\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 line-height:\cf0 \strokec5  \cf11 \strokec11 1.35\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--text-primary)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 h1\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 1.75rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-weight:\cf0 \strokec5  \cf11 \strokec11 700\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding-bottom:\cf0 \strokec5  \cf11 \strokec11 0.75rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 1.75rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-bottom:\cf0 \strokec5  \cf11 \strokec11 1.5px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 var(--border-subtle)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 h2\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 1.25rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-weight:\cf0 \strokec5  \cf11 \strokec11 700\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 0.85rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 h3\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 1.08rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-weight:\cf0 \strokec5  \cf11 \strokec11 700\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 0.4rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .sr-only\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 position:\cf0 \strokec5  \cf10 \strokec10 absolute\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 width:\cf0 \strokec5  \cf11 \strokec11 1px\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 height:\cf0 \strokec5  \cf11 \strokec11 1px\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin:\cf0 \strokec5  \cf11 \strokec11 -1px\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 overflow:\cf0 \strokec5  \cf10 \strokec10 hidden\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 clip:\cf0 \strokec5  \cf10 \strokec10 rect(\cf11 \strokec11 0\cf0 \strokec5 , \cf11 \strokec11 0\cf0 \strokec5 , \cf11 \strokec11 0\cf0 \strokec5 , \cf11 \strokec11 0\cf10 \strokec10 )\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 white-space:\cf0 \strokec5  \cf10 \strokec10 nowrap\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .hidden\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 display:\cf0 \strokec5  \cf10 \strokec10 none\cf0 \strokec5  \cf8 \strokec8 !important\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf9 \strokec9 /* ==========================================================================\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf9 \cb3 \strokec9        3. LAYOUT CONTAINERS\cf0 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9        ========================================================================== */\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf7 \strokec7 .container\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 width:\cf0 \strokec5  \cf11 \strokec11 100%\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 max-width:\cf0 \strokec5  \cf11 \strokec11 860px\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf10 \strokec10 auto\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 1.25rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .reading-measure\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 max-width:\cf0 \strokec5  \cf11 \strokec11 72ch\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf9 \strokec9 /* ==========================================================================\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf9 \cb3 \strokec9        4. STICKY TOP ACCESSIBILITY TOOLBAR\cf0 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9        ========================================================================== */\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf7 \strokec7 .a11y-toolbar\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 position:\cf0 \strokec5  \cf10 \strokec10 sticky\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 top:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 z-index:\cf0 \strokec5  \cf11 \strokec11 50\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 var(--bg-toolbar)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-bottom:\cf0 \strokec5  \cf11 \strokec11 1.5px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 var(--border-subtle)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 0.6rem\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .toolbar-inner\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 display:\cf0 \strokec5  \cf10 \strokec10 flex\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 flex-wrap:\cf0 \strokec5  \cf10 \strokec10 wrap\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 align-items:\cf0 \strokec5  \cf10 \strokec10 center\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 justify-content:\cf0 \strokec5  \cf10 \strokec10 space-between\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 gap:\cf0 \strokec5  \cf11 \strokec11 0.75rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .toolbar-controls\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 display:\cf0 \strokec5  \cf10 \strokec10 flex\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 flex-wrap:\cf0 \strokec5  \cf10 \strokec10 wrap\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 align-items:\cf0 \strokec5  \cf10 \strokec10 center\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 gap:\cf0 \strokec5  \cf11 \strokec11 0.65rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .skip-link\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 0.85rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-weight:\cf0 \strokec5  \cf11 \strokec11 700\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 0.35rem\cf0 \strokec5  \cf11 \strokec11 0.6rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border:\cf0 \strokec5  \cf11 \strokec11 1.5px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 transparent\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-radius:\cf0 \strokec5  \cf11 \strokec11 6px\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .size-group\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 display:\cf0 \strokec5  \cf10 \strokec10 inline-flex\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 align-items:\cf0 \strokec5  \cf10 \strokec10 center\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 gap:\cf0 \strokec5  \cf11 \strokec11 0.35rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .toolbar-label\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 0.82rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-weight:\cf0 \strokec5  \cf11 \strokec11 700\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--text-secondary)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin-right:\cf0 \strokec5  \cf11 \strokec11 0.2rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .tool-btn\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 var(--btn-secondary-bg)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--btn-secondary-text)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border:\cf0 \strokec5  \cf11 \strokec11 1.5px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 var(--border-strong)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-radius:\cf0 \strokec5  \cf11 \strokec11 6px\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 0.3rem\cf0 \strokec5  \cf11 \strokec11 0.65rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 0.85rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-weight:\cf0 \strokec5  \cf11 \strokec11 700\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 cursor:\cf0 \strokec5  \cf10 \strokec10 pointer\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 min-height:\cf0 \strokec5  \cf11 \strokec11 38px\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 min-width:\cf0 \strokec5  \cf11 \strokec11 38px\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .tool-btn\cf0 \strokec5 [\cf10 \strokec10 aria-pressed\cf0 \strokec5 =\cf12 \strokec12 "true"\cf0 \strokec5 ] \{\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 var(--active-bg)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--active-text)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf9 \strokec9 /* ==========================================================================\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf9 \cb3 \strokec9        5. SITE HEADER & ARIA TAB NAVIGATION\cf0 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9        ========================================================================== */\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf7 \strokec7 .site-header\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 border-bottom:\cf0 \strokec5  \cf11 \strokec11 2px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 var(--border-strong)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 2.25rem\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 1.75rem\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .site-identity\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 1.5rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .name-row\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 display:\cf0 \strokec5  \cf10 \strokec10 flex\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 flex-wrap:\cf0 \strokec5  \cf10 \strokec10 wrap\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 align-items:\cf0 \strokec5  \cf10 \strokec10 baseline\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 gap:\cf0 \strokec5  \cf11 \strokec11 0.6rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .site-title\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 2rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-weight:\cf0 \strokec5  \cf11 \strokec11 700\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 letter-spacing:\cf0 \strokec5  \cf11 \strokec11 -0.01em\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--text-primary)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 text-decoration:\cf0 \strokec5  \cf10 \strokec10 none\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .site-title:hover\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 transparent\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 text-decoration:\cf0 \strokec5  \cf10 \strokec10 underline\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .korean-name\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 font-weight:\cf0 \strokec5  \cf11 \strokec11 400\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .pronouns\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 0.9rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-weight:\cf0 \strokec5  \cf11 \strokec11 700\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--text-secondary)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .site-subtitle\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin-top:\cf0 \strokec5  \cf11 \strokec11 0.45rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 0.98rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--text-secondary)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .tablist\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 display:\cf0 \strokec5  \cf10 \strokec10 flex\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 flex-wrap:\cf0 \strokec5  \cf10 \strokec10 wrap\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 gap:\cf0 \strokec5  \cf11 \strokec11 0.5rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .tab-btn\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 transparent\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--text-primary)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border:\cf0 \strokec5  \cf11 \strokec11 2px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 transparent\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-radius:\cf0 \strokec5  \cf11 \strokec11 6px\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 0.5rem\cf0 \strokec5  \cf11 \strokec11 0.9rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 0.92rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-weight:\cf0 \strokec5  \cf11 \strokec11 700\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 cursor:\cf0 \strokec5  \cf10 \strokec10 pointer\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .tab-btn:hover\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 border-color:\cf0 \strokec5  \cf10 \strokec10 var(--border-strong)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 var(--bg-surface)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .tab-btn\cf0 \strokec5 [\cf10 \strokec10 aria-selected\cf0 \strokec5 =\cf12 \strokec12 "true"\cf0 \strokec5 ] \{\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 var(--active-bg)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--active-text)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-color:\cf0 \strokec5  \cf10 \strokec10 var(--border-strong)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf9 \strokec9 /* ==========================================================================\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf9 \cb3 \strokec9        6. MAIN CONTENT, CARDS & CV DETAILS\cf0 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9        ========================================================================== */\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf7 \strokec7 main\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 2.5rem\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 3.5rem\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 min-height:\cf0 \strokec5  \cf11 \strokec11 60vh\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .tabpanel\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 display:\cf0 \strokec5  \cf10 \strokec10 none\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .tabpanel.active\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 display:\cf0 \strokec5  \cf10 \strokec10 block\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .card\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 var(--bg-surface)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border:\cf0 \strokec5  \cf11 \strokec11 1.5px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 var(--border-subtle)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-radius:\cf0 \strokec5  \cf11 \strokec11 8px\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 1.5rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 1.5rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .section-block\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 2.5rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .section-heading-line\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 padding-bottom:\cf0 \strokec5  \cf11 \strokec11 0.45rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 1.25rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-bottom:\cf0 \strokec5  \cf11 \strokec11 1.5px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 var(--border-subtle)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .keyword-list\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 display:\cf0 \strokec5  \cf10 \strokec10 flex\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 flex-wrap:\cf0 \strokec5  \cf10 \strokec10 wrap\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 gap:\cf0 \strokec5  \cf11 \strokec11 0.55rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 list-style:\cf0 \strokec5  \cf10 \strokec10 none\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 1.75rem\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .keyword-tag\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 var(--bg-page)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--text-primary)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border:\cf0 \strokec5  \cf11 \strokec11 1.5px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 var(--border-strong)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-radius:\cf0 \strokec5  \cf11 \strokec11 6px\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 0.25rem\cf0 \strokec5  \cf11 \strokec11 0.75rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 0.85rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-weight:\cf0 \strokec5  \cf11 \strokec11 700\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .badge\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 display:\cf0 \strokec5  \cf10 \strokec10 inline-block\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 0.78rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-weight:\cf0 \strokec5  \cf11 \strokec11 700\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 0.18rem\cf0 \strokec5  \cf11 \strokec11 0.6rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border:\cf0 \strokec5  \cf11 \strokec11 1.5px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 var(--border-strong)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-radius:\cf0 \strokec5  \cf11 \strokec11 6px\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 var(--bg-page)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--text-primary)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 0.5rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .meta-text\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 0.88rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--text-secondary)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 0.9rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .btn-row\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 display:\cf0 \strokec5  \cf10 \strokec10 flex\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 flex-wrap:\cf0 \strokec5  \cf10 \strokec10 wrap\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 gap:\cf0 \strokec5  \cf11 \strokec11 0.65rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin-top:\cf0 \strokec5  \cf11 \strokec11 1rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .btn\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 display:\cf0 \strokec5  \cf10 \strokec10 inline-flex\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 align-items:\cf0 \strokec5  \cf10 \strokec10 center\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 justify-content:\cf0 \strokec5  \cf10 \strokec10 center\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 0.5rem\cf0 \strokec5  \cf11 \strokec11 0.95rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 0.88rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-weight:\cf0 \strokec5  \cf11 \strokec11 700\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-radius:\cf0 \strokec5  \cf11 \strokec11 6px\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border:\cf0 \strokec5  \cf11 \strokec11 2px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 var(--border-strong)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 cursor:\cf0 \strokec5  \cf10 \strokec10 pointer\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 text-decoration:\cf0 \strokec5  \cf10 \strokec10 none\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 min-height:\cf0 \strokec5  \cf11 \strokec11 42px\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .btn-primary\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 var(--btn-primary-bg)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--btn-primary-text)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .btn-primary:hover\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 opacity:\cf0 \strokec5  \cf11 \strokec11 0.88\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 var(--btn-primary-bg)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .btn-secondary\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 var(--btn-secondary-bg)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--btn-secondary-text)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .btn-secondary:hover\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 var(--bg-toolbar)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .abstract-box\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin-top:\cf0 \strokec5  \cf11 \strokec11 1.15rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding-top:\cf0 \strokec5  \cf11 \strokec11 1rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-top:\cf0 \strokec5  \cf11 \strokec11 1.5px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 var(--border-subtle)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 0.95rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .clean-list\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 list-style:\cf0 \strokec5  \cf10 \strokec10 none\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .clean-list\cf0 \strokec5  \cf7 \strokec7 li\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 0.85rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .clean-list\cf0 \strokec5  \cf7 \strokec7 li:last-child\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .bullet-list\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 padding-left:\cf0 \strokec5  \cf11 \strokec11 1.35rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .bullet-list\cf0 \strokec5  \cf7 \strokec7 li\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 0.75rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .bullet-list\cf0 \strokec5  \cf7 \strokec7 li:last-child\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .publications\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 list-style:\cf0 \strokec5  \cf10 \strokec10 none\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .publications\cf0 \strokec5  > \cf7 \strokec7 li\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 1.15rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .publications\cf0 \strokec5  > \cf7 \strokec7 li:last-child\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .publications\cf0 \strokec5  \cf7 \strokec7 ul\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 padding-left:\cf0 \strokec5  \cf11 \strokec11 1.35rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin:\cf0 \strokec5  \cf11 \strokec11 0.4rem\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .publications\cf0 \strokec5  \cf7 \strokec7 ul\cf0 \strokec5  \cf7 \strokec7 li\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 0.65rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .publications\cf0 \strokec5  \cf7 \strokec7 ul\cf0 \strokec5  \cf7 \strokec7 li:last-child\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .cv-header-row\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 display:\cf0 \strokec5  \cf10 \strokec10 flex\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 flex-wrap:\cf0 \strokec5  \cf10 \strokec10 wrap\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 align-items:\cf0 \strokec5  \cf10 \strokec10 center\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 justify-content:\cf0 \strokec5  \cf10 \strokec10 space-between\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 gap:\cf0 \strokec5  \cf11 \strokec11 1rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding-bottom:\cf0 \strokec5  \cf11 \strokec11 1rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 1.75rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-bottom:\cf0 \strokec5  \cf11 \strokec11 1.5px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 var(--border-subtle)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .cv-header-row\cf0 \strokec5  \cf7 \strokec7 h1\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 border-bottom:\cf0 \strokec5  \cf10 \strokec10 none\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding-bottom:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 details.cv-details\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 background-color:\cf0 \strokec5  \cf10 \strokec10 var(--bg-surface)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border:\cf0 \strokec5  \cf11 \strokec11 1.5px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 var(--border-subtle)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-radius:\cf0 \strokec5  \cf11 \strokec11 8px\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 1rem\cf0 \strokec5  \cf11 \strokec11 1.25rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin-top:\cf0 \strokec5  \cf11 \strokec11 1.15rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 1.15rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 details.cv-details\cf0 \strokec5  \cf7 \strokec7 summary\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 font-weight:\cf0 \strokec5  \cf11 \strokec11 700\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 1rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 cursor:\cf0 \strokec5  \cf10 \strokec10 pointer\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--text-primary)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 0.2rem\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-radius:\cf0 \strokec5  \cf11 \strokec11 4px\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 details.cv-details\cf0 \strokec5  \cf7 \strokec7 summary:focus-visible\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 outline:\cf0 \strokec5  \cf11 \strokec11 3px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 var(--focus-ring)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 outline-offset:\cf0 \strokec5  \cf11 \strokec11 3px\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 details.cv-details\cf0 \strokec5 [\cf10 \strokec10 open\cf0 \strokec5 ] \cf7 \strokec7 summary\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 1rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding-bottom:\cf0 \strokec5  \cf11 \strokec11 0.6rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 border-bottom:\cf0 \strokec5  \cf11 \strokec11 1.5px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 var(--border-subtle)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .cv-sublist\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 padding-left:\cf0 \strokec5  \cf11 \strokec11 1.35rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 margin:\cf0 \strokec5  \cf11 \strokec11 0.35rem\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 0.94rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--text-secondary)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .cv-sublist\cf0 \strokec5  \cf7 \strokec7 li\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 margin-bottom:\cf0 \strokec5  \cf11 \strokec11 0.3rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf9 \strokec9 /* ==========================================================================\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf9 \cb3 \strokec9        7. FOOTER\cf0 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9        ========================================================================== */\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf7 \strokec7 .site-footer\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 border-top:\cf0 \strokec5  \cf11 \strokec11 2px\cf0 \strokec5  \cf10 \strokec10 solid\cf0 \strokec5  \cf10 \strokec10 var(--border-strong)\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 1.75rem\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 2.5rem\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 0.85rem\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 var(--text-secondary)\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     \cf7 \strokec7 .footer-inner\cf0 \strokec5  \{\cb1 \
+\cb3       \cf4 \strokec4 display:\cf0 \strokec5  \cf10 \strokec10 flex\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 flex-wrap:\cf0 \strokec5  \cf10 \strokec10 wrap\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 justify-content:\cf0 \strokec5  \cf10 \strokec10 space-between\cf0 \strokec5 ;\cb1 \
+\cb3       \cf4 \strokec4 gap:\cf0 \strokec5  \cf11 \strokec11 0.75rem\cf0 \strokec5 ;\cb1 \
+\cb3     \}\cb1 \
+\
+\cb3     @\cf7 \strokec7 media\cf0 \strokec5  (\cf7 \strokec7 max-width:\cf0 \strokec5  600\cf7 \strokec7 px\cf0 \strokec5 ) \{\cb1 \
+\cb3       .site-title \{\cb1 \
+\cb3         \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 1.6rem\cf0 \strokec5 ;\cb1 \
+\cb3       \}\cb1 \
+\cb3       \cf7 \strokec7 .card\cf0 \strokec5  \{\cb1 \
+\cb3         \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 1.15rem\cf0 \strokec5 ;\cb1 \
+\cb3       \}\cb1 \
+\cb3     \}\cb1 \
+\cb3   \cf6 \strokec6 </\cf7 \strokec7 style\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf7 \strokec7 head\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf7 \strokec7 body\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3   \cf9 \strokec9 <!-- Sticky Top Accessibility Toolbar -->\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "a11y-toolbar"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "region"\cf0 \strokec5  \cf4 \strokec4 aria-label\cf6 \strokec6 =\cf8 \strokec8 "Accessibility Controls"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "container toolbar-inner"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "#main-content"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "skip-link"\cf6 \strokec6 >\cf0 \strokec5 Skip to main content\cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "toolbar-controls"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "size-group"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "group"\cf0 \strokec5  \cf4 \strokec4 aria-label\cf6 \strokec6 =\cf8 \strokec8 "Font size controls"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "toolbar-label"\cf6 \strokec6 >\cf0 \strokec5 Text Size:\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "tool-btn"\cf0 \strokec5  \cf4 \strokec4 data-size\cf6 \strokec6 =\cf8 \strokec8 "normal"\cf0 \strokec5  \cf4 \strokec4 aria-pressed\cf6 \strokec6 =\cf8 \strokec8 "true"\cf0 \strokec5  \cf4 \strokec4 aria-label\cf6 \strokec6 =\cf8 \strokec8 "Default text size (19px)"\cf6 \strokec6 >\cf0 \strokec5 A\cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "tool-btn"\cf0 \strokec5  \cf4 \strokec4 data-size\cf6 \strokec6 =\cf8 \strokec8 "large"\cf0 \strokec5  \cf4 \strokec4 aria-pressed\cf6 \strokec6 =\cf8 \strokec8 "false"\cf0 \strokec5  \cf4 \strokec4 aria-label\cf6 \strokec6 =\cf8 \strokec8 "Large text size (22px)"\cf6 \strokec6 >\cf0 \strokec5 A+\cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "tool-btn"\cf0 \strokec5  \cf4 \strokec4 data-size\cf6 \strokec6 =\cf8 \strokec8 "xlarge"\cf0 \strokec5  \cf4 \strokec4 aria-pressed\cf6 \strokec6 =\cf8 \strokec8 "false"\cf0 \strokec5  \cf4 \strokec4 aria-label\cf6 \strokec6 =\cf8 \strokec8 "Extra large text size (26px)"\cf6 \strokec6 >\cf0 \strokec5 A++\cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "theme-toggle"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "tool-btn"\cf0 \strokec5  \cf4 \strokec4 aria-pressed\cf6 \strokec6 =\cf8 \strokec8 "false"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           High-Contrast Dark\cb1 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3   \cf9 \strokec9 <!-- Site Header & 4-Tab Navigation -->\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 header\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "site-header"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "container"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "site-identity"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "name-row"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "#home"\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "home-title-link"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "site-title"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             Jaewon Byun \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf8 \strokec8 "ko"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "korean-name"\cf6 \strokec6 >\cf0 \strokec5 (\uc0\u48320 \u51116 \u50896 )\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "pronouns"\cf6 \strokec6 >\cf0 \strokec5 (he/him)\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "site-subtitle"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           PhD Student, Department of Anthropology (Sociocultural Anthropology), University of Minnesota\cb1 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 nav\cf0 \strokec5  \cf4 \strokec4 aria-label\cf6 \strokec6 =\cf8 \strokec8 "Primary Portfolio Navigation"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "tablist"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "tablist"\cf0 \strokec5  \cf4 \strokec4 aria-label\cf6 \strokec6 =\cf8 \strokec8 "Portfolio Sections"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "tab"\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "tab-home"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "tab-btn"\cf0 \strokec5  \cf4 \strokec4 data-target\cf6 \strokec6 =\cf8 \strokec8 "home"\cf0 \strokec5  \cf4 \strokec4 aria-controls\cf6 \strokec6 =\cf8 \strokec8 "panel-home"\cf0 \strokec5  \cf4 \strokec4 aria-selected\cf6 \strokec6 =\cf8 \strokec8 "true"\cf0 \strokec5  \cf4 \strokec4 tabindex\cf6 \strokec6 =\cf8 \strokec8 "0"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             Home / About\cb1 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "tab"\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "tab-research"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "tab-btn"\cf0 \strokec5  \cf4 \strokec4 data-target\cf6 \strokec6 =\cf8 \strokec8 "research"\cf0 \strokec5  \cf4 \strokec4 aria-controls\cf6 \strokec6 =\cf8 \strokec8 "panel-research"\cf0 \strokec5  \cf4 \strokec4 aria-selected\cf6 \strokec6 =\cf8 \strokec8 "false"\cf0 \strokec5  \cf4 \strokec4 tabindex\cf6 \strokec6 =\cf8 \strokec8 "-1"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             Research\cb1 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "tab"\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "tab-writing"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "tab-btn"\cf0 \strokec5  \cf4 \strokec4 data-target\cf6 \strokec6 =\cf8 \strokec8 "writing"\cf0 \strokec5  \cf4 \strokec4 aria-controls\cf6 \strokec6 =\cf8 \strokec8 "panel-writing"\cf0 \strokec5  \cf4 \strokec4 aria-selected\cf6 \strokec6 =\cf8 \strokec8 "false"\cf0 \strokec5  \cf4 \strokec4 tabindex\cf6 \strokec6 =\cf8 \strokec8 "-1"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             Writing &amp; Manuscripts\cb1 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "tab"\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "tab-cv"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "tab-btn"\cf0 \strokec5  \cf4 \strokec4 data-target\cf6 \strokec6 =\cf8 \strokec8 "cv"\cf0 \strokec5  \cf4 \strokec4 aria-controls\cf6 \strokec6 =\cf8 \strokec8 "panel-cv"\cf0 \strokec5  \cf4 \strokec4 aria-selected\cf6 \strokec6 =\cf8 \strokec8 "false"\cf0 \strokec5  \cf4 \strokec4 tabindex\cf6 \strokec6 =\cf8 \strokec8 "-1"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             CV\cb1 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 </\cf7 \strokec7 nav\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 </\cf7 \strokec7 header\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3   \cf9 \strokec9 <!-- Screen Reader Status Announcer -->\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "sr-announcer"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "sr-only"\cf0 \strokec5  \cf4 \strokec4 aria-live\cf6 \strokec6 =\cf8 \strokec8 "polite"\cf0 \strokec5  \cf4 \strokec4 aria-atomic\cf6 \strokec6 =\cf8 \strokec8 "true"\cf6 \strokec6 ></\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3   \cf9 \strokec9 <!-- Main Content Area -->\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 main\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "main-content"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "container"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3     \cf9 \strokec9 <!-- ======================================================================\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf9 \cb3 \strokec9          TAB 1: HOME / ABOUT\cf0 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9          ====================================================================== -->\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf6 \strokec6 <\cf7 \strokec7 section\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "panel-home"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "tabpanel active"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "tabpanel"\cf0 \strokec5  \cf4 \strokec4 aria-labelledby\cf6 \strokec6 =\cf8 \strokec8 "tab-home"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 h1\cf0 \strokec5  \cf4 \strokec4 tabindex\cf6 \strokec6 =\cf8 \strokec8 "-1"\cf6 \strokec6 >\cf0 \strokec5 About\cf6 \strokec6 </\cf7 \strokec7 h1\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 ul\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "keyword-list"\cf0 \strokec5  \cf4 \strokec4 aria-label\cf6 \strokec6 =\cf8 \strokec8 "Research Keywords"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 li\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "keyword-tag"\cf6 \strokec6 >\cf0 \strokec5 Critical Disability Studies\cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 li\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "keyword-tag"\cf6 \strokec6 >\cf0 \strokec5 Critical Ethnic Studies\cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 li\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "keyword-tag"\cf6 \strokec6 >\cf0 \strokec5 Political Anthropology\cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 </\cf7 \strokec7 ul\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "reading-measure section-block"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5 Jaewon Byun\cf6 \strokec6 </\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5  (he/him) is a PhD student in Sociocultural Anthropology at the University of Minnesota. Before coming to Minnesota, he studied Theatre Studies at Korea National University of Arts, Public Administration at Seoul National University, and Cultural Sociology at KU Leuven. His doctoral research examines the intersections of care and security in Minnesota through the lens of Disability Anthropology.\cb1 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           Before starting his scholarly trajectory, he interned as the first disabled Googler at Google Korea, served as public policy director at Solidarity Against Disability Discrimination (\cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf8 \strokec8 "ko"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u51204 \u44397 \u51109 \u50528 \u51064 \u52264 \u48324 \u52384 \u54224 \u50672 \u45824 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 ), wrote a monthly opinion column for the Kyunghyang Shinmun (\cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf8 \strokec8 "ko"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u44221 \u54693 \u49888 \u47928 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 ), and was selected as a Kakao Impact Fellow. Throughout his career, he has consulted with human rights organizations, corporations, law firms, and government entities, including the National Assembly and the U.S. Embassy in South Korea.\cb1 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "card reading-measure"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \strokec5 Contact\cf6 \strokec6 </\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 ul\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "clean-list"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5 Email:\cf6 \strokec6 </\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "mailto:byun0045@umn.edu"\cf6 \strokec6 >\cf0 \strokec5 byun0045@umn.edu\cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5 Affiliation:\cf6 \strokec6 </\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             Department of Anthropology, University of Minnesota\cb1 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 ul\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 section\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3     \cf9 \strokec9 <!-- ======================================================================\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf9 \cb3 \strokec9          TAB 2: RESEARCH\cf0 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9          ====================================================================== -->\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf6 \strokec6 <\cf7 \strokec7 section\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "panel-research"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "tabpanel"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "tabpanel"\cf0 \strokec5  \cf4 \strokec4 aria-labelledby\cf6 \strokec6 =\cf8 \strokec8 "tab-research"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 h1\cf0 \strokec5  \cf4 \strokec4 tabindex\cf6 \strokec6 =\cf8 \strokec8 "-1"\cf6 \strokec6 >\cf0 \strokec5 Research\cf6 \strokec6 </\cf7 \strokec7 h1\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "reading-measure"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 article\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "card"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "badge"\cf6 \strokec6 >\cf0 \strokec5 Current Doctoral Research\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \strokec5 Care and Security\cf6 \strokec6 </\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             Ethnographic inquiry examining how state security and grassroots care practices collide and are redefined by disabled BIPOC communities, with a focus on Operation Metro Surge in Minnesota.\cb1 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 article\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 section\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3     \cf9 \strokec9 <!-- ======================================================================\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf9 \cb3 \strokec9          TAB 3: WRITING & MANUSCRIPTS\cf0 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9          ====================================================================== -->\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf6 \strokec6 <\cf7 \strokec7 section\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "panel-writing"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "tabpanel"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "tabpanel"\cf0 \strokec5  \cf4 \strokec4 aria-labelledby\cf6 \strokec6 =\cf8 \strokec8 "tab-writing"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 h1\cf0 \strokec5  \cf4 \strokec4 tabindex\cf6 \strokec6 =\cf8 \strokec8 "-1"\cf6 \strokec6 >\cf0 \strokec5 Writing &amp; Manuscripts\cf6 \strokec6 </\cf7 \strokec7 h1\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "reading-measure"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 <!-- Conference Presentations (2026) -->\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "section-block"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 h2\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "section-heading-line"\cf6 \strokec6 >\cf0 \strokec5 Conference Presentations (2026)\cf6 \strokec6 </\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3           \cf9 \strokec9 <!-- Annual Disability & Accessibility Symposium at Yale 2026 -->\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 article\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "card"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "badge"\cf6 \strokec6 >\cf0 \strokec5 Yale 2026 &middot; New Haven\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 h3\cf6 \strokec6 >\cf0 \strokec5 Crip Fetishism: An Autoethnography of Living Labor in Critical Disability Studies in the US\cf6 \strokec6 </\cf7 \strokec7 h3\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "meta-text"\cf6 \strokec6 >\cf0 \strokec5 Annual Disability &amp; Accessibility Symposium, New Haven, 2026\cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "btn-row"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "btn btn-secondary toggle-btn"\cf0 \strokec5  \cf4 \strokec4 aria-expanded\cf6 \strokec6 =\cf8 \strokec8 "false"\cf0 \strokec5  \cf4 \strokec4 aria-controls\cf6 \strokec6 =\cf8 \strokec8 "abstract-yale"\cf0 \strokec5  \cf4 \strokec4 data-open-label\cf6 \strokec6 =\cf8 \strokec8 "Read Abstract"\cf0 \strokec5  \cf4 \strokec4 data-close-label\cf6 \strokec6 =\cf8 \strokec8 "Hide Abstract"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 Read Abstract\cb1 \
+\cb3               \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "mailto:byun0045@umn.edu?subject=Paper%20Request:%20Crip%20Fetishism"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "btn btn-primary"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 Request Paper via Email\cb1 \
+\cb3               \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "abstract-yale"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "abstract-box hidden"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5 Abstract:\cf6 \strokec6 </\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5  Drawing on seven months of autoethnographic experience as a disabled doctoral student in the U.S., this paper examines how critical disability studies operates within ableist academic structures and capitalist labor relations. Adapting Marx&rsquo;s commodity fetishism alongside crip theory and disability genealogies, it theorizes &ldquo;crip fetishism&rdquo; to show how emancipatory theories can alienate disabled laborers and reclaim everyday solidarity.\cb1 \
+\cb3               \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 article\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3           \cf9 \strokec9 <!-- American Studies Association 2026 -->\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 article\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "card"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "badge"\cf6 \strokec6 >\cf0 \strokec5 ASA 2026 &middot; Chicago\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 h3\cf6 \strokec6 >\cf0 \strokec5 The Arena of Cura: An Ethnography of Crip Care in Operation Metro Surge\cf6 \strokec6 </\cf7 \strokec7 h3\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "meta-text"\cf6 \strokec6 >\cf0 \strokec5 American Studies Association (ASA) Annual Meeting, Chicago, 2026\cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "btn-row"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "btn btn-secondary toggle-btn"\cf0 \strokec5  \cf4 \strokec4 aria-expanded\cf6 \strokec6 =\cf8 \strokec8 "false"\cf0 \strokec5  \cf4 \strokec4 aria-controls\cf6 \strokec6 =\cf8 \strokec8 "abstract-asa"\cf0 \strokec5  \cf4 \strokec4 data-open-label\cf6 \strokec6 =\cf8 \strokec8 "Read Abstract"\cf0 \strokec5  \cf4 \strokec4 data-close-label\cf6 \strokec6 =\cf8 \strokec8 "Hide Abstract"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 Read Abstract\cb1 \
+\cb3               \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "mailto:byun0045@umn.edu?subject=Paper%20Request:%20The%20Arena%20of%20Cura"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "btn btn-primary"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 Request Paper via Email\cb1 \
+\cb3               \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "abstract-asa"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "abstract-box hidden"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5 Abstract:\cf6 \strokec6 </\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5  Draws on an ethnographic encounter between an elderly Indigenous disabled woman and an East Asian disabled F-1 visa holder in South Minneapolis during Operation Metro Surge. Engaging John T. Hamilton's philology of Cura, Heidegger, and Jina B. Kim's infrastructure of care, the paper introduces &ldquo;the Arena of Cura&rdquo; to analyze the antagonism between state security and disability care, proposing &ldquo;fugitive security&rdquo; as a ground-up practice of collective survival.\cb1 \
+\cb3               \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 article\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3           \cf9 \strokec9 <!-- American Anthropological Association 2026 -->\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 article\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "card"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "badge"\cf6 \strokec6 >\cf0 \strokec5 AAA 2026 &middot; St. Louis\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 h3\cf6 \strokec6 >\cf0 \strokec5 Tethered Tethering: Correspondence, Lines, and the Crip Abject\cf6 \strokec6 </\cf7 \strokec7 h3\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "meta-text"\cf6 \strokec6 >\cf0 \strokec5 American Anthropological Association (AAA) Annual Meeting, St. Louis, 2026\cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "btn-row"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "btn btn-secondary toggle-btn"\cf0 \strokec5  \cf4 \strokec4 aria-expanded\cf6 \strokec6 =\cf8 \strokec8 "false"\cf0 \strokec5  \cf4 \strokec4 aria-controls\cf6 \strokec6 =\cf8 \strokec8 "abstract-aaa"\cf0 \strokec5  \cf4 \strokec4 data-open-label\cf6 \strokec6 =\cf8 \strokec8 "Read Abstract"\cf0 \strokec5  \cf4 \strokec4 data-close-label\cf6 \strokec6 =\cf8 \strokec8 "Hide Abstract"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 Read Abstract\cb1 \
+\cb3               \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "mailto:byun0045@umn.edu?subject=Paper%20Request:%20Tethered%20Tethering"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "btn btn-primary"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 Request Paper via Email\cb1 \
+\cb3               \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "abstract-aaa"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "abstract-box hidden"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5 Abstract:\cf6 \strokec6 </\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5  Critically engages Tim Ingold's concepts of correspondence and the line through queer crip autotheory and an ethnography of queer hookup culture. Examining how ableist sensory regimes relegate disabled bodies to the abject, the paper introduces &ldquo;tethered tethering&rdquo; to capture the existential tension between the ontological condition of disability and the embodied intentionality to connect.\cb1 \
+\cb3               \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 article\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3         \cf9 \strokec9 <!-- Books & Journal Articles (Korean) -->\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "section-block"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 h2\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "section-heading-line"\cf6 \strokec6 >\cf0 \strokec5 Books &amp; Journal Articles (Korean)\cf6 \strokec6 </\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 article\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "card"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 ul\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "publications"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5 Solo-authored book\cf6 \strokec6 </\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 ul\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf8 \strokec8 "ko"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u51109 \u50528 \u49884 \u48124  \u48520 \u48373 \u51333  (\u52285 \u48708 , 2023)\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  &mdash; Disabled Civil Disobedience\cf6 \strokec6 <\cf7 \strokec7 br\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 small\cf0 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf8 \strokec8 "color: var(--text-secondary);"\cf6 \strokec6 >\cf0 \strokec5 &#9733; Nominated for the 2024 Korea Publication Culture Award\cf6 \strokec6 </\cf7 \strokec7 small\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 ul\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5 Co-authored books\cf6 \strokec6 </\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 ul\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf8 \strokec8 "ko"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u50864 \u47532 \u51032  \u49345 \u52376 \u44032  \u48120 \u47000 \u47484  \u48148 \u44992  \u49688  \u51080 \u51012 \u44620  (\u46041 \u50500 \u49884 \u50500 , 2023)\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  &mdash; Disability and COVID-19\cb1 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf8 \strokec8 "ko"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u51109 \u50528 , \u49884 \u49444 \u51012  \u45208 \u49436 \u45796  (\u51652 \u49892 \u51032 \u55192 , 2025)\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  &mdash; Disability and Deinstitutionalization Policy\cf6 \strokec6 <\cf7 \strokec7 br\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 small\cf0 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf8 \strokec8 "color: var(--text-secondary);"\cf6 \strokec6 >\cf0 \strokec5 &#9733; Selected for the 2025 Sejong Books\cf6 \strokec6 </\cf7 \strokec7 small\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 ul\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5 Journal Article\cf6 \strokec6 </\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 ul\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     &ldquo;\cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf8 \strokec8 "ko"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u52824 \u50976 \u47484  \u48148 \u46972 \u45716  \u47560 \u51020 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 &rdquo; (\cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf8 \strokec8 "ko"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u54620 \u44397 \u44256 \u51204 \u50668 \u49457 \u47928 \u54617 \u50672 \u44396 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 , 2024) &mdash; \cf6 \strokec6 <\cf7 \strokec7 em\cf6 \strokec6 >\cf0 \strokec5 Desire of Cure\cf6 \strokec6 </\cf7 \strokec7 em\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                   \cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 ul\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 ul\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 article\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 section\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3     \cf9 \strokec9 <!-- ======================================================================\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf9 \cb3 \strokec9          TAB 4: CV\cf0 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9          ====================================================================== -->\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf6 \strokec6 <\cf7 \strokec7 section\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "panel-cv"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "tabpanel"\cf0 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf8 \strokec8 "tabpanel"\cf0 \strokec5  \cf4 \strokec4 aria-labelledby\cf6 \strokec6 =\cf8 \strokec8 "tab-cv"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "cv-header-row"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 h1\cf0 \strokec5  \cf4 \strokec4 tabindex\cf6 \strokec6 =\cf8 \strokec8 "-1"\cf6 \strokec6 >\cf0 \strokec5 Curriculum Vitae\cf6 \strokec6 </\cf7 \strokec7 h1\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 <\cf7 \strokec7 a\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "https://docs.google.com/document/d/1RjOxyO-jmT27RkmCKaQ4QMhM1cgaWdMjUQICGgCRNxg/preview\'94\cf0 \strokec5  \cf4 \strokec4 target\cf6 \strokec6 =\cf8 \strokec8 "_blank"\cf0 \strokec5  \cf4 \strokec4 rel\cf6 \strokec6 =\cf8 \strokec8 "noopener noreferrer"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "btn btn-primary"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3           View Full CV\cb1 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "reading-measure"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 <!-- 1. Education -->\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "section-block"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 h2\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "section-heading-line"\cf6 \strokec6 >\cf0 \strokec5 Education\cf6 \strokec6 </\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 <\cf7 \strokec7 ul\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "clean-list"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5 University of Minnesota, College of Liberal Arts\cf6 \strokec6 </\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5  | 2025&ndash;Present\cf6 \strokec6 <\cf7 \strokec7 br\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               Doctoral Student in Sociocultural Anthropology\cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5 KU Leuven, Faculty of Social Science\cf6 \strokec6 </\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5  | 2024&ndash;2025\cf6 \strokec6 <\cf7 \strokec7 br\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               M.A. in Cultural Sociology\cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5 Seoul National University, Graduate School of Public Administration\cf6 \strokec6 </\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5  | 2022&ndash;2024\cf6 \strokec6 <\cf7 \strokec7 br\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               Doctoral Student in Public Administration\cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5 Seoul National University, Graduate School of Public Administration\cf6 \strokec6 </\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5  | 2020\cf6 \strokec6 <\cf7 \strokec7 br\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               M.P.A. in Public Administration\cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               \cf6 \strokec6 <\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5 Korea National University of Arts, School of Drama\cf6 \strokec6 </\cf7 \strokec7 strong\cf6 \strokec6 >\cf0 \strokec5  | 2017\cf6 \strokec6 <\cf7 \strokec7 br\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3               B.A. in Theatre Studies\cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 li\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3           \cf6 \strokec6 </\cf7 \strokec7 ul\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\
+	</div>\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 section\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 </\cf7 \strokec7 main\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3   \cf9 \strokec9 <!-- Site Footer -->\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 footer\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "site-footer"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "container footer-inner"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 &copy; 2026 Jaewon Byun (\cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf8 \strokec8 "ko"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u48320 \u51116 \u50896 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 ) &middot; Built for web accessibility.\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "mailto:byun0045@umn.edu"\cf6 \strokec6 >\cf0 \strokec5 byun0045@umn.edu\cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 </\cf7 \strokec7 footer\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3   \cf9 \strokec9 <!-- Pure Vanilla JavaScript (Zero External Dependencies) -->\cf0 \cb1 \strokec5 \
+\cb3   \cf6 \strokec6 <\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     (\cf8 \strokec8 function\cf0 \strokec5  () \{\cb1 \
+\cb3       \cf12 \strokec12 'use strict'\cf0 \strokec5 ;\cb1 \
+\
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  htmlEl = document.documentElement;\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  announcer = document.getElementById(\cf12 \strokec12 'sr-announcer'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  tabs = \cf13 \strokec13 Array\cf0 \strokec5 .\cf8 \strokec8 from\cf0 \strokec5 (document.querySelectorAll(\cf12 \strokec12 '[role="tab"]'\cf0 \strokec5 ));\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  panels = \cf13 \strokec13 Array\cf0 \strokec5 .\cf8 \strokec8 from\cf0 \strokec5 (document.querySelectorAll(\cf12 \strokec12 '[role="tabpanel"]'\cf0 \strokec5 ));\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  homeTitleLink = document.getElementById(\cf12 \strokec12 'home-title-link'\cf0 \strokec5 );\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  sizeButtons = \cf13 \strokec13 Array\cf0 \strokec5 .\cf8 \strokec8 from\cf0 \strokec5 (document.querySelectorAll(\cf12 \strokec12 '[data-size]'\cf0 \strokec5 ));\cb1 \
+\cb3       \cf8 \strokec8 const\cf0 \strokec5  themeToggle = document.getElementById(\cf12 \strokec12 'theme-toggle'\cf0 \strokec5 );\cb1 \
+\
+\cb3       \cf8 \strokec8 function\cf0 \strokec5  announce(text) \{\cb1 \
+\cb3         announcer.textContent = \cf12 \strokec12 ''\cf0 \strokec5 ;\cb1 \
+\cb3         window.setTimeout(\cf8 \strokec8 function\cf0 \strokec5  () \{\cb1 \
+\cb3           announcer.textContent = text;\cb1 \
+\cb3         \}, \cf11 \strokec11 40\cf0 \strokec5 );\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       \cf9 \strokec9 /* 1. Font Size Controls */\cf0 \cb1 \strokec5 \
+\cb3       sizeButtons.forEach(\cf8 \strokec8 function\cf0 \strokec5  (btn) \{\cb1 \
+\cb3         btn.addEventListener(\cf12 \strokec12 'click'\cf0 \strokec5 , \cf8 \strokec8 function\cf0 \strokec5  () \{\cb1 \
+\cb3           \cf8 \strokec8 const\cf0 \strokec5  size = btn.getAttribute(\cf12 \strokec12 'data-size'\cf0 \strokec5 );\cb1 \
+\cb3           htmlEl.setAttribute(\cf12 \strokec12 'data-text-size'\cf0 \strokec5 , size);\cb1 \
+\cb3           sizeButtons.forEach(\cf8 \strokec8 function\cf0 \strokec5  (b) \{\cb1 \
+\cb3             b.setAttribute(\cf12 \strokec12 'aria-pressed'\cf0 \strokec5 , b === btn ? \cf12 \strokec12 'true'\cf0 \strokec5  : \cf12 \strokec12 'false'\cf0 \strokec5 );\cb1 \
+\cb3           \});\cb1 \
+\cb3           announce(\cf12 \strokec12 'Text size set to '\cf0 \strokec5  + btn.getAttribute(\cf12 \strokec12 'aria-label'\cf0 \strokec5 ));\cb1 \
+\cb3         \});\cb1 \
+\cb3       \});\cb1 \
+\
+\cb3       \cf9 \strokec9 /* 2. High-Contrast Dark Mode Toggle */\cf0 \cb1 \strokec5 \
+\cb3       themeToggle.addEventListener(\cf12 \strokec12 'click'\cf0 \strokec5 , \cf8 \strokec8 function\cf0 \strokec5  () \{\cb1 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  isDark = htmlEl.getAttribute(\cf12 \strokec12 'data-theme'\cf0 \strokec5 ) === \cf12 \strokec12 'dark'\cf0 \strokec5 ;\cb1 \
+\cb3         \cf8 \strokec8 if\cf0 \strokec5  (isDark) \{\cb1 \
+\cb3           htmlEl.setAttribute(\cf12 \strokec12 'data-theme'\cf0 \strokec5 , \cf12 \strokec12 'light'\cf0 \strokec5 );\cb1 \
+\cb3           themeToggle.setAttribute(\cf12 \strokec12 'aria-pressed'\cf0 \strokec5 , \cf12 \strokec12 'false'\cf0 \strokec5 );\cb1 \
+\cb3           themeToggle.textContent = \cf12 \strokec12 'High-Contrast Dark'\cf0 \strokec5 ;\cb1 \
+\cb3           announce(\cf12 \strokec12 'Switched to WCAG AAA Light Mode'\cf0 \strokec5 );\cb1 \
+\cb3         \} \cf8 \strokec8 else\cf0 \strokec5  \{\cb1 \
+\cb3           htmlEl.setAttribute(\cf12 \strokec12 'data-theme'\cf0 \strokec5 , \cf12 \strokec12 'dark'\cf0 \strokec5 );\cb1 \
+\cb3           themeToggle.setAttribute(\cf12 \strokec12 'aria-pressed'\cf0 \strokec5 , \cf12 \strokec12 'true'\cf0 \strokec5 );\cb1 \
+\cb3           themeToggle.textContent = \cf12 \strokec12 'Light Mode'\cf0 \strokec5 ;\cb1 \
+\cb3           announce(\cf12 \strokec12 'Switched to WCAG AAA High-Contrast Dark Mode'\cf0 \strokec5 );\cb1 \
+\cb3         \}\cb1 \
+\cb3       \});\cb1 \
+\
+\cb3       \cf9 \strokec9 /* 3. ARIA Tab Switching (Click + Left/Right/Home/End Keys) */\cf0 \cb1 \strokec5 \
+\cb3       \cf8 \strokec8 function\cf0 \strokec5  activateTab(targetId, focusHeading) \{\cb1 \
+\cb3         tabs.forEach(\cf8 \strokec8 function\cf0 \strokec5  (tab) \{\cb1 \
+\cb3           \cf8 \strokec8 const\cf0 \strokec5  isSelected = tab.getAttribute(\cf12 \strokec12 'data-target'\cf0 \strokec5 ) === targetId;\cb1 \
+\cb3           tab.setAttribute(\cf12 \strokec12 'aria-selected'\cf0 \strokec5 , isSelected ? \cf12 \strokec12 'true'\cf0 \strokec5  : \cf12 \strokec12 'false'\cf0 \strokec5 );\cb1 \
+\cb3           tab.setAttribute(\cf12 \strokec12 'tabindex'\cf0 \strokec5 , isSelected ? \cf12 \strokec12 '0'\cf0 \strokec5  : \cf12 \strokec12 '-1'\cf0 \strokec5 );\cb1 \
+\cb3         \});\cb1 \
+\
+\cb3         panels.forEach(\cf8 \strokec8 function\cf0 \strokec5  (panel) \{\cb1 \
+\cb3           \cf8 \strokec8 const\cf0 \strokec5  isMatch = panel.id === \cf12 \strokec12 'panel-'\cf0 \strokec5  + targetId;\cb1 \
+\cb3           panel.classList.toggle(\cf12 \strokec12 'active'\cf0 \strokec5 , isMatch);\cb1 \
+\cb3           \cf8 \strokec8 if\cf0 \strokec5  (isMatch && focusHeading) \{\cb1 \
+\cb3             \cf8 \strokec8 const\cf0 \strokec5  heading = panel.querySelector(\cf12 \strokec12 'h1'\cf0 \strokec5 );\cb1 \
+\cb3             \cf8 \strokec8 if\cf0 \strokec5  (heading) \{\cb1 \
+\cb3               heading.focus(\{ preventScroll: \cf8 \strokec8 true\cf0 \strokec5  \});\cb1 \
+\cb3               announce(\cf12 \strokec12 'Opened '\cf0 \strokec5  + heading.textContent.trim() + \cf12 \strokec12 ' section'\cf0 \strokec5 );\cb1 \
+\cb3             \}\cb1 \
+\cb3           \}\cb1 \
+\cb3         \});\cb1 \
+\
+\cb3         window.scrollTo(\{ top: \cf11 \strokec11 0\cf0 \strokec5 , behavior: \cf12 \strokec12 'smooth'\cf0 \strokec5  \});\cb1 \
+\cb3       \}\cb1 \
+\
+\cb3       tabs.forEach(\cf8 \strokec8 function\cf0 \strokec5  (tab, index) \{\cb1 \
+\cb3         tab.addEventListener(\cf12 \strokec12 'click'\cf0 \strokec5 , \cf8 \strokec8 function\cf0 \strokec5  () \{\cb1 \
+\cb3           activateTab(tab.getAttribute(\cf12 \strokec12 'data-target'\cf0 \strokec5 ), \cf8 \strokec8 true\cf0 \strokec5 );\cb1 \
+\cb3         \});\cb1 \
+\
+\cb3         tab.addEventListener(\cf12 \strokec12 'keydown'\cf0 \strokec5 , \cf8 \strokec8 function\cf0 \strokec5  (e) \{\cb1 \
+\cb3           \cf8 \strokec8 let\cf0 \strokec5  nextIndex = \cf8 \strokec8 null\cf0 \strokec5 ;\cb1 \
+\cb3           \cf8 \strokec8 if\cf0 \strokec5  (e.key === \cf12 \strokec12 'ArrowRight'\cf0 \strokec5 ) \{\cb1 \
+\cb3             nextIndex = (index + \cf11 \strokec11 1\cf0 \strokec5 ) % tabs.length;\cb1 \
+\cb3           \} \cf8 \strokec8 else\cf0 \strokec5  \cf8 \strokec8 if\cf0 \strokec5  (e.key === \cf12 \strokec12 'ArrowLeft'\cf0 \strokec5 ) \{\cb1 \
+\cb3             nextIndex = (index - \cf11 \strokec11 1\cf0 \strokec5  + tabs.length) % tabs.length;\cb1 \
+\cb3           \} \cf8 \strokec8 else\cf0 \strokec5  \cf8 \strokec8 if\cf0 \strokec5  (e.key === \cf12 \strokec12 'Home'\cf0 \strokec5 ) \{\cb1 \
+\cb3             nextIndex = \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
+\cb3           \} \cf8 \strokec8 else\cf0 \strokec5  \cf8 \strokec8 if\cf0 \strokec5  (e.key === \cf12 \strokec12 'End'\cf0 \strokec5 ) \{\cb1 \
+\cb3             nextIndex = tabs.length - \cf11 \strokec11 1\cf0 \strokec5 ;\cb1 \
+\cb3           \}\cb1 \
+\
+\cb3           \cf8 \strokec8 if\cf0 \strokec5  (nextIndex !== \cf8 \strokec8 null\cf0 \strokec5 ) \{\cb1 \
+\cb3             e.preventDefault();\cb1 \
+\cb3             \cf8 \strokec8 const\cf0 \strokec5  nextTab = tabs[nextIndex];\cb1 \
+\cb3             activateTab(nextTab.getAttribute(\cf12 \strokec12 'data-target'\cf0 \strokec5 ), \cf8 \strokec8 false\cf0 \strokec5 );\cb1 \
+\cb3             nextTab.focus();\cb1 \
+\cb3           \}\cb1 \
+\cb3         \});\cb1 \
+\cb3       \});\cb1 \
+\
+\cb3       homeTitleLink.addEventListener(\cf12 \strokec12 'click'\cf0 \strokec5 , \cf8 \strokec8 function\cf0 \strokec5  (e) \{\cb1 \
+\cb3         e.preventDefault();\cb1 \
+\cb3         activateTab(\cf12 \strokec12 'home'\cf0 \strokec5 , \cf8 \strokec8 true\cf0 \strokec5 );\cb1 \
+\cb3       \});\cb1 \
+\
+\cb3       \cf9 \strokec9 /* 4. Expandable Abstracts Toggle */\cf0 \cb1 \strokec5 \
+\cb3       document.querySelectorAll(\cf12 \strokec12 '.toggle-btn'\cf0 \strokec5 ).forEach(\cf8 \strokec8 function\cf0 \strokec5  (btn) \{\cb1 \
+\cb3         btn.addEventListener(\cf12 \strokec12 'click'\cf0 \strokec5 , \cf8 \strokec8 function\cf0 \strokec5  () \{\cb1 \
+\cb3           \cf8 \strokec8 const\cf0 \strokec5  target = document.getElementById(btn.getAttribute(\cf12 \strokec12 'aria-controls'\cf0 \strokec5 ));\cb1 \
+\cb3           \cf8 \strokec8 if\cf0 \strokec5  (!target) \cf8 \strokec8 return\cf0 \strokec5 ;\cb1 \
+\cb3           \cf8 \strokec8 const\cf0 \strokec5  isExpanded = btn.getAttribute(\cf12 \strokec12 'aria-expanded'\cf0 \strokec5 ) === \cf12 \strokec12 'true'\cf0 \strokec5 ;\cb1 \
+\cb3           btn.setAttribute(\cf12 \strokec12 'aria-expanded'\cf0 \strokec5 , isExpanded ? \cf12 \strokec12 'false'\cf0 \strokec5  : \cf12 \strokec12 'true'\cf0 \strokec5 );\cb1 \
+\cb3           btn.textContent = isExpanded\cb1 \
+\cb3             ? btn.getAttribute(\cf12 \strokec12 'data-open-label'\cf0 \strokec5 )\cb1 \
+\cb3             : btn.getAttribute(\cf12 \strokec12 'data-close-label'\cf0 \strokec5 );\cb1 \
+\cb3           target.classList.toggle(\cf12 \strokec12 'hidden'\cf0 \strokec5 , isExpanded);\cb1 \
+\cb3         \});\cb1 \
+\cb3       \});\cb1 \
+\cb3     \})();\cb1 \
+\cb3   \cf6 \strokec6 </\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf7 \strokec7 body\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 </\cf7 \strokec7 html\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+}
